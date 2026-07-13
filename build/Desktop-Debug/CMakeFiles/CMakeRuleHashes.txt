@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+f262813d4d3e7f8afc4c7a65713a5876 CMakeFiles/message-queue-qt_autogen
+f262813d4d3e7f8afc4c7a65713a5876 CMakeFiles/message-queue-qt_autogen_timestamp_deps
+ae6b9452bf1155ff5febd461c664545b message-queue-qt_autogen/timestamp

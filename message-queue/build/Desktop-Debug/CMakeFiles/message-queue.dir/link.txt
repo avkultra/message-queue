@@ -1,1 +1,0 @@
-/usr/bin/g++-13 -DQT_QML_DEBUG -g "CMakeFiles/message-queue.dir/main.cpp.o" -o message-queue 

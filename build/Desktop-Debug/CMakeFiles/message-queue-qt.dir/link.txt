@@ -1,0 +1,1 @@
+/usr/bin/g++-13 -DQT_QML_DEBUG -g "CMakeFiles/message-queue-qt.dir/message-queue-qt_autogen/mocs_compilation.cpp.o" "CMakeFiles/message-queue-qt.dir/main.cpp.o" "CMakeFiles/message-queue-qt.dir/messagequeue.cpp.o" "CMakeFiles/message-queue-qt.dir/writer.cpp.o" "CMakeFiles/message-queue-qt.dir/reader.cpp.o" -o message-queue-qt  /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.4.2 

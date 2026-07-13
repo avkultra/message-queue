@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/kual/Develop/message-queue/message-queue
+CMAKE_SOURCE_DIR = /home/kual/Develop/message-queue
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/kual/Develop/message-queue/message-queue/build/Desktop-Debug
+CMAKE_BINARY_DIR = /home/kual/Develop/message-queue/build/Desktop-Debug
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -132,9 +132,9 @@ install/strip/fast: preinstall/fast
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/kual/Develop/message-queue/message-queue/build/Desktop-Debug/CMakeFiles /home/kual/Develop/message-queue/message-queue/build/Desktop-Debug//CMakeFiles/progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kual/Develop/message-queue/build/Desktop-Debug/CMakeFiles /home/kual/Develop/message-queue/build/Desktop-Debug//CMakeFiles/progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/kual/Develop/message-queue/message-queue/build/Desktop-Debug/CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/kual/Develop/message-queue/build/Desktop-Debug/CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -162,24 +162,50 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named message-queue
+# Target rules for targets named message-queue-qt
 
 # Build rule for target.
-message-queue: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 message-queue
-.PHONY : message-queue
+message-queue-qt: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 message-queue-qt
+.PHONY : message-queue-qt
 
 # fast build rule for target.
-message-queue/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue.dir/build.make CMakeFiles/message-queue.dir/build
-.PHONY : message-queue/fast
+message-queue-qt/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/build
+.PHONY : message-queue-qt/fast
+
+#=============================================================================
+# Target rules for targets named message-queue-qt_autogen_timestamp_deps
+
+# Build rule for target.
+message-queue-qt_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 message-queue-qt_autogen_timestamp_deps
+.PHONY : message-queue-qt_autogen_timestamp_deps
+
+# fast build rule for target.
+message-queue-qt_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt_autogen_timestamp_deps.dir/build.make CMakeFiles/message-queue-qt_autogen_timestamp_deps.dir/build
+.PHONY : message-queue-qt_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named message-queue-qt_autogen
+
+# Build rule for target.
+message-queue-qt_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 message-queue-qt_autogen
+.PHONY : message-queue-qt_autogen
+
+# fast build rule for target.
+message-queue-qt_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt_autogen.dir/build.make CMakeFiles/message-queue-qt_autogen.dir/build
+.PHONY : message-queue-qt_autogen/fast
 
 main.o: main.cpp.o
 .PHONY : main.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue.dir/build.make CMakeFiles/message-queue.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -187,7 +213,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue.dir/build.make CMakeFiles/message-queue.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -195,8 +221,104 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue.dir/build.make CMakeFiles/message-queue.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/main.cpp.s
 .PHONY : main.cpp.s
+
+message-queue-qt_autogen/mocs_compilation.o: message-queue-qt_autogen/mocs_compilation.cpp.o
+.PHONY : message-queue-qt_autogen/mocs_compilation.o
+
+# target to build an object file
+message-queue-qt_autogen/mocs_compilation.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/message-queue-qt_autogen/mocs_compilation.cpp.o
+.PHONY : message-queue-qt_autogen/mocs_compilation.cpp.o
+
+message-queue-qt_autogen/mocs_compilation.i: message-queue-qt_autogen/mocs_compilation.cpp.i
+.PHONY : message-queue-qt_autogen/mocs_compilation.i
+
+# target to preprocess a source file
+message-queue-qt_autogen/mocs_compilation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/message-queue-qt_autogen/mocs_compilation.cpp.i
+.PHONY : message-queue-qt_autogen/mocs_compilation.cpp.i
+
+message-queue-qt_autogen/mocs_compilation.s: message-queue-qt_autogen/mocs_compilation.cpp.s
+.PHONY : message-queue-qt_autogen/mocs_compilation.s
+
+# target to generate assembly for a file
+message-queue-qt_autogen/mocs_compilation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/message-queue-qt_autogen/mocs_compilation.cpp.s
+.PHONY : message-queue-qt_autogen/mocs_compilation.cpp.s
+
+messagequeue.o: messagequeue.cpp.o
+.PHONY : messagequeue.o
+
+# target to build an object file
+messagequeue.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/messagequeue.cpp.o
+.PHONY : messagequeue.cpp.o
+
+messagequeue.i: messagequeue.cpp.i
+.PHONY : messagequeue.i
+
+# target to preprocess a source file
+messagequeue.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/messagequeue.cpp.i
+.PHONY : messagequeue.cpp.i
+
+messagequeue.s: messagequeue.cpp.s
+.PHONY : messagequeue.s
+
+# target to generate assembly for a file
+messagequeue.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/messagequeue.cpp.s
+.PHONY : messagequeue.cpp.s
+
+reader.o: reader.cpp.o
+.PHONY : reader.o
+
+# target to build an object file
+reader.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/reader.cpp.o
+.PHONY : reader.cpp.o
+
+reader.i: reader.cpp.i
+.PHONY : reader.i
+
+# target to preprocess a source file
+reader.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/reader.cpp.i
+.PHONY : reader.cpp.i
+
+reader.s: reader.cpp.s
+.PHONY : reader.s
+
+# target to generate assembly for a file
+reader.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/reader.cpp.s
+.PHONY : reader.cpp.s
+
+writer.o: writer.cpp.o
+.PHONY : writer.o
+
+# target to build an object file
+writer.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/writer.cpp.o
+.PHONY : writer.cpp.o
+
+writer.i: writer.cpp.i
+.PHONY : writer.i
+
+# target to preprocess a source file
+writer.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/writer.cpp.i
+.PHONY : writer.cpp.i
+
+writer.s: writer.cpp.s
+.PHONY : writer.s
+
+# target to generate assembly for a file
+writer.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/message-queue-qt.dir/build.make CMakeFiles/message-queue-qt.dir/writer.cpp.s
+.PHONY : writer.cpp.s
 
 # Help Target
 help:
@@ -210,10 +332,24 @@ help:
 	@echo "... install/strip"
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
-	@echo "... message-queue"
+	@echo "... message-queue-qt_autogen"
+	@echo "... message-queue-qt_autogen_timestamp_deps"
+	@echo "... message-queue-qt"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... message-queue-qt_autogen/mocs_compilation.o"
+	@echo "... message-queue-qt_autogen/mocs_compilation.i"
+	@echo "... message-queue-qt_autogen/mocs_compilation.s"
+	@echo "... messagequeue.o"
+	@echo "... messagequeue.i"
+	@echo "... messagequeue.s"
+	@echo "... reader.o"
+	@echo "... reader.i"
+	@echo "... reader.s"
+	@echo "... writer.o"
+	@echo "... writer.i"
+	@echo "... writer.s"
 .PHONY : help
 
 
