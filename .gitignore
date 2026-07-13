@@ -81,3 +81,7 @@ Thumbs.db
 
 # Logs
 *.log
+# Игнорируем папки сборки
+build/
+*.user
+*.user.*
